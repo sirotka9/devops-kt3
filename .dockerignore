@@ -3,5 +3,3 @@ node_modules
 .github
 coverage
 *.test.js
-README.md
-setup.sh
